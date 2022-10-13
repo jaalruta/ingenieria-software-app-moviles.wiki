@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Listar Carreras | Como administrador quiero ver el listado de carreras registradas para revisar que carreras  tengo | ja.ruedat@uniandes.edu.co |
+| [HU01](HU01) | Listar Carreras | Como administrador quiero ver el listado de carreras registradas para revisar que carreras  tengo | ja.ruedat@uniandes.edu.co |
 | [HU002](HU002) | Abrir Carrera | Como administrador quiero  abrir una carrera y ver las apuestas asociadas a la carrera mostrando el valor de la apuesta, nombre del apostador y el competidor al que le aposto, pará revisar el estado de la carrera | ja.ruedat@uniandes.edu.co |
 | [HU003](HU003) | Editar Carrera | Como administrador quiero editar una carrera para actualizar o corregir la información de esta | ja.ruedat@uniandes.edu.co |
 | [HU004](HU004) | Termina Carrera | Como administrador quiero terminar una carrera y registrar un ganador para poder darla como finalizada | ja.ruedat@uniandes.edu.co |
