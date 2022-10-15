@@ -34,10 +34,9 @@ ACTIVIDADES HISTORIA DE USUARIO BASE
 | 8  | Generar el APK                                | 1,5                 |
 
 DETALLE VELOCIDAD SPRINT DEL EQUIPO
-
 | Equipo                               | Ingeniería de software para app móviles                         |
-| Nº Horas por Semana                  | 7,2                                                             |
 | ------------------------------------ | --------------------------------------------------------------- |
+| Nº Horas por Semana                  | 7,2                                                             |
 | Nº Semanas                           | 2                                                               |
 | Nº de Desarrolladores                | 4                                                               |
 | Tareas transversales al proyecto     | Hacer el diseño arquitectonico (dos horas por semana)           2 horas |
