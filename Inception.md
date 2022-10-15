@@ -44,4 +44,4 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 |                                      | Reunion semanal (15 minutos por reunion , 2 reuniones x semana) 2 horas |
 |                                      | retrospectiva(2 hora por reunion , 1 reunion x sprint)          2 horas |
 | Total Horas Asignadas para el Sprint | 48,6                                                            |
-| Velocidad del Sprint                 | 10                                                              |
+| Velocidad del Sprint                 | 10 PHU/SPRINT                                                   |
