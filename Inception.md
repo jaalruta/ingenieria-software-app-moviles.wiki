@@ -59,3 +59,4 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 | HU09          | COMENTAR UN ALBUM                                | SPRINT 3 | 4                   | 4                   | 3                     | 4                   | 4                        |
 
 | TOTAL PHU               | 30 |
+|------------------------|-----|
