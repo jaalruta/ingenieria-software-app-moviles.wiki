@@ -1,3 +1,1 @@
-# Inception
-
-## Product backlog
+# Product backlog
