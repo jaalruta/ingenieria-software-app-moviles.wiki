@@ -7,5 +7,5 @@
 | [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesen  | j.otalvaro@uniandes.edu.co |
 | [HU04](HU04) |  |  | |
 | [HU05](HU05) |  |  |  |
-| [HU06](HU06) | | |  |
+| [HU06](HU06) | Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|       |
 | [HU07](HU07) | Crear Álbum | Como coleccionista quiero agregar un álbum al listado | ja.ruedat@uniandes.edu.co |
