@@ -33,6 +33,7 @@
 | 7           | Desplegar la solución | 1,5 |
 | 8           | Generar el APK | 1,5 |
 
+
 | Detalle de Velocidad del Sprint Equipo                          |
 | --------------------------------------------------------------- |
 | Equipo                                                          |  |
