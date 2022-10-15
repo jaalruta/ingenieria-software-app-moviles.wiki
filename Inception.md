@@ -13,10 +13,34 @@
 
 ## Velocidad del equipo
 
-Historia de usuario base
+HISTORIA DE USUARIO BASE
 | ID                                                    | HU02                                                                                          |
 | ----------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | Titulo                                                | CONSULTAR LA INFORMACION DETALLADA DE UN ÁLBUM                                                |
 | Descripción                                           | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el |
 | Puntos de Historia de Usuario asignados a la historia | 4                                                                                             |
 | Sumatoria de Horas                                    | 18                                                                                            |
+
+ACTIVIDADES HISTORIA DE USUARIO BASE
+| ID | Descripción                                   | Estimación de Horas |
+| -- | --------------------------------------------- | ------------------- |
+| 1  | Implementar la capa ViewModel del patron MVVM | 2                   |
+| 2  | Crear el componente ArtistViewModel           | 2,5                 |
+| 3  | Implementar la capa Model del patron MVVM     | 2                   |
+| 4  | Crear el componente ArtistData                | 2,5                 |
+| 5  | Ajustar el consumo al API Rest                | 2                   |
+| 6  | Implementar la estrategia de pruebas          | 4                   |
+| 7  | Desplegar la solución                         | 1,5                 |
+| 8  | Generar el APK                                | 1,5                 |
+
+DETALLE VELOCIDAD SPRINT DEL EQUIPO
+| Nº Horas por Semana                  | 7,2                                                             |
+| ------------------------------------ | --------------------------------------------------------------- |
+| Nº Semanas                           | 2                                                               |
+| Nº de Desarrolladores                | 4                                                               |
+| Tareas transversales al proyecto     | Hacer el diseño arquitectonico (dos horas por semana)           2 |
+|                                      | Hacer la la estrategia de pruebas (3 horas por semana)          3 |
+|                                      | Reunion semanal (15 minutos por reunion , 2 reuniones x semana) 2 |
+|                                      | retrospectiva(2 hora por reunion , 1 reunion x sprint)          2 |
+| Total Horas Asignadas para el Sprint | 48,6                                                            |
+| Velocidad del Sprint                 | 10                                                              |
