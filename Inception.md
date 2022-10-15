@@ -45,3 +45,16 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 |                                      | retrospectiva(2 hora por reunion , 1 reunion x sprint)          2 horas |
 | Total Horas Asignadas para el Sprint | 48,6                                                            |
 | Velocidad del Sprint                 | 10 PHU/SPRINT                                                   |
+
+## Planning Poker
+
+| historia      | descripcion                                      | asignacion | sprint   | Planning poker jair | Planning poker juan | Planning poker andres | Planning poker ilse | Puntos de historia final |  |
+| ------------- | ------------------------------------------------ | ---------- | -------- | ------------------- | ------------------- | --------------------- | ------------------- | ------------------------ |  |
+| HU01          | CONSULTA CATALOGO DE ALBUMES                     | JAIR       | SPRINT 1 | 3                   | 3                   | 2                     | 3                   | 3                        |  |
+| HU02(Hu base) | CONSULTA LA INFORMACION DETALLADA DEL ALBUM      | JUAN       | SPRINT 1 | 4                   | 4                   | 4                     | 5                   | 4                        |  |
+| HU03          | CONSULTAR EL LISTADO DE ARTISTAS                 | JUAN       | SPRINT 2 | 3                   | 3                   | 3                     | 4                   | 3                        |  |
+| HU04          | CONSULTAR LA INFORMACION DETALLADA DE UN ARTISTA | ILSE       | SPRINT 2 | 4                   | 4                   | 4                     | 4                   | 4                        |  |
+| HU05          | CONSULTAR LISTADO DE COLECCIONES                 | ILSE       | SPRINT 2 | 3                   | 4                   | 3                     | 3                   | 3                        |  |
+| HU07          | CREAR UN ALBUM                                   | JAIR       | SPRINT 3 | 5                   | 5                   | 5                     | 4                   | 5                        |  |
+| HU06          | CONSULTAR INFORMACION DETALLADA DE COLECCIONISTA | ANDRES     | SPRINT 3 | 4                   | 4                   | 4                     | 4                   | 4                        |  |
+| HU09          | COMENTAR UN ALBUM                                | ANDRES     | SPRINT 3 | 4                   | 4                   | 3                     | 4                   | 4                        |  |
