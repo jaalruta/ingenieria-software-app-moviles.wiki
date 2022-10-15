@@ -48,7 +48,7 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 
 ## Planning Poker
 
-| historia      | descripcion                                      | asignacion | sprint   | Planning poker jair | Planning poker juan | Planning poker andres | Planning poker ilse | Puntos de historia final |  |
+ historia      | descripcion                                      | asignacion | sprint   | Planning poker jair | Planning poker juan | Planning poker andres | Planning poker ilse | Puntos de historia final |  |
 | ------------- | ------------------------------------------------ | ---------- | -------- | ------------------- | ------------------- | --------------------- | ------------------- | ------------------------ |  |
 | HU01          | CONSULTA CATALOGO DE ALBUMES                     | JAIR       | SPRINT 1 | 3                   | 3                   | 2                     | 3                   | 3                        |  |
 | HU02(Hu base) | CONSULTA LA INFORMACION DETALLADA DEL ALBUM      | JUAN       | SPRINT 1 | 4                   | 4                   | 4                     | 5                   | 4                        |  |
