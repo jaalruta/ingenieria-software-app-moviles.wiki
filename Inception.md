@@ -57,3 +57,5 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 | HU07          | CREAR UN ALBUM                                   | SPRINT 3 | 5                   | 5                   | 5                     | 4                   | 5                        |
 | HU06          | CONSULTAR INFORMACION DETALLADA DE COLECCIONISTA | SPRINT 3 | 4                   | 4                   | 4                     | 4                   | 4                        |
 | HU09          | COMENTAR UN ALBUM                                | SPRINT 3 | 4                   | 4                   | 3                     | 4                   | 4                        |
+
+| TOTAL PHU               | 30 |
