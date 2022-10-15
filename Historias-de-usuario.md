@@ -9,3 +9,4 @@
 | [HU05](HU05) |  |  |  |
 | [HU06](HU06) | Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|       |
 | [HU07](HU07) | Crear Álbum | Como coleccionista quiero agregar un álbum al listado | ja.ruedat@uniandes.edu.co |
+| [HU08](HU08) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |     |
