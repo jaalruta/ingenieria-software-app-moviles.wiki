@@ -34,6 +34,7 @@ ACTIVIDADES HISTORIA DE USUARIO BASE
 | 8  | Generar el APK                                | 1,5                 |
 
 DETALLE VELOCIDAD SPRINT DEL EQUIPO
+
 | Equipo                               | Ingeniería de software para app móviles                         |
 | Nº Horas por Semana                  | 7,2                                                             |
 | ------------------------------------ | --------------------------------------------------------------- |
