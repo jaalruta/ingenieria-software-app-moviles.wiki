@@ -47,7 +47,7 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 | Velocidad del Sprint                 | 10 PHU/SPRINT                                                   |
 
 ## Planning Poker
-| HISTORIA      | DESCRIPCIÓN                                      | SPRINT   | Planning poker Jair | Planning poker Juan | Planning poker Andres | Planning poker Ilse | Puntos de historia final |
+| HISTORIA      | DESCRIPCIÓN                                      | SPRINT   | Planning poker Jair | Planning poker Juan | Planning poker Andres | Planning poker Ilse | PHU FINAL |
 | ------------- | ------------------------------------------------ | -------- | ------------------- | ------------------- | --------------------- | ------------------- | ------------------------ |
 | HU01          | CONSULTA CATALOGO DE ALBUMES                     | SPRINT 1 | 3                   | 3                   | 2                     | 3                   | 3                        |
 | HU02(HU base) | CONSULTA LA INFORMACION DETALLADA DEL ALBUM      | SPRINT 1 | 4                   | 4                   | 4                     | 5                   | 4                        |
