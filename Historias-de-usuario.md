@@ -1,4 +1,4 @@
-## Listado de historias de usuario 
+## Product Backlog
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
