@@ -39,9 +39,9 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 | ------------------------------------ | --------------------------------------------------------------- |
 | Nº Semanas                           | 2                                                               |
 | Nº de Desarrolladores                | 4                                                               |
-| Tareas transversales al proyecto     | Hacer el diseño arquitectonico (dos horas por semana)           2 |
-|                                      | Hacer la la estrategia de pruebas (3 horas por semana)          3 |
-|                                      | Reunion semanal (15 minutos por reunion , 2 reuniones x semana) 2 |
-|                                      | retrospectiva(2 hora por reunion , 1 reunion x sprint)          2 |
+| Tareas transversales al proyecto     | Hacer el diseño arquitectonico (dos horas por semana)           2 horas |
+|                                      | Hacer la la estrategia de pruebas (3 horas por semana)          3 horas |
+|                                      | Reunion semanal (15 minutos por reunion , 2 reuniones x semana) 2 horas |
+|                                      | retrospectiva(2 hora por reunion , 1 reunion x sprint)          2 horas |
 | Total Horas Asignadas para el Sprint | 48,6                                                            |
 | Velocidad del Sprint                 | 10                                                              |
