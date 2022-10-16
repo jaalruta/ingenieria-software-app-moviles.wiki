@@ -1,3 +1,8 @@
+Registro y soporte de las reuniones grupales que se realizan los lunes después de la sesión de preguntas del curso Ingeniería de software para aplicaciones móviles dando cumplimiento al contrato de trabajo del grupo 
+
+[Contrato de trabajo ](https://github.com/jaalruta/ingenieria-software-app-moviles/files/9795528/CONTRATO-TRABAJO-MOVILES.pdf)
+
+
 ## Semana 1
 [Grabación reunión](https://user-images.githubusercontent.com/98656539/196009703-d54fad79-1e16-42e7-a897-735ba649ac2e.mp4)
 
