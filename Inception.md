@@ -62,4 +62,4 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 |------------------------|-----|
 
 ## Mockup/prototipo digital navegable
-[Prototipo app móvil](https://www.figma.com/file/wrRzbKU5auZChzordk2i0s/APP-moviles?node-id=38%3A327)
+[Prototipo app móvil](https://www.figma.com/proto/wrRzbKU5auZChzordk2i0s/APP-moviles?node-id=38%3A327&starting-point-node-id=69%3A1263)
