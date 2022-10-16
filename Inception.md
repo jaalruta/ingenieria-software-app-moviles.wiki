@@ -60,3 +60,6 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 
 | TOTAL PHU               | 30 |
 |------------------------|-----|
+
+## Mockup/prototipo digital navegable
+[Prototipo app móvil](https://www.figma.com/file/wrRzbKU5auZChzordk2i0s/APP-moviles?node-id=38%3A327)
