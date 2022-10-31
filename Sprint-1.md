@@ -21,6 +21,7 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 
 # Retrospectiva
 
-La retrospectiva del sprint 1 la podrá consultar en el siguiente link 
+La retrospectiva del sprint 1 la podrá consultar en el siguiente link
+ 
 [Retrospectiva](https://miro.com/app/board/uXjVPZOuXIg=/?share_link_id=629788441143)
 
