@@ -15,7 +15,12 @@ El APK generado podra ser descargado en el siguiente link
 
 # Estrategia de pruebas
 
-La estrategia de pruebas podra ser descargada del siguiente link
+La estrategia de pruebas podrá ser descargada del siguiente link
 
 [Estrategia de pruebas](https://docs.google.com/document/d/1_RdQH1NyDWeqsQdhJ_UFgyok4tDmkXQh/edit?usp=share_link&ouid=117230139036233446434&rtpof=true&sd=true)
+
+# Retrospectiva
+
+La retrospectiva del sprint 1 la podrá consultar en el siguiente link 
+[Retrospectiva](https://miro.com/app/board/uXjVPZOuXIg=/?share_link_id=629788441143)
 
