@@ -65,7 +65,5 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 [Prototipo app móvil](https://www.figma.com/proto/wrRzbKU5auZChzordk2i0s/APP-moviles?node-id=38%3A327&starting-point-node-id=69%3A1263)
 
 ## Retrospectiva
-
-La retrospectiva del sprint 1 la podrá consultar en el siguiente link
  
 [Retrospectiva](https://miro.com/app/board/uXjVPZOuXIg=/?share_link_id=629788441143)
