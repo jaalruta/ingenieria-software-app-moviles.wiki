@@ -9,6 +9,12 @@ El APK generado podra ser descargado en el siguiente link
 
 A continuación se presentan los diagramas y diseños arquitectónicos usados para el desarrollo de las historias del Sprint 1. Para estos se tuvieron en cuenta como clase principal "Álbumes" con sus diferentes métodos, atributos y asociaciones con componentes como la API, UI y base de datos.
 
+## Diagrama de clases
+![clases](https://user-images.githubusercontent.com/98656539/200142764-56e3fba0-9ac8-4903-ae65-024bb6d69811.png)
+## Diagrama de componentes
+![C-C](https://user-images.githubusercontent.com/98656539/200142774-a8800842-f567-44fe-8bd5-324ddc4ce314.png)
+## Diagrama de paquetes
+![Paquetes](https://user-images.githubusercontent.com/98656539/200142778-7079024a-5424-44fe-b681-c6c201710f57.png)
 ## Diagrama de contexto
 ![diagrama de contexto](https://user-images.githubusercontent.com/98671337/198906493-f86e6319-40ef-4c96-be7b-f202f947a3f8.jpg)
 ## Diagrama de arquitectura
