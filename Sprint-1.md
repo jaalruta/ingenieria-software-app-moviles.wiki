@@ -6,6 +6,9 @@ El APK generado podra ser descargado en el siguiente link
 [Apk](https://drive.google.com/file/d/1Vgk9-_G83B-umnEvwqIb2AGddF6LHxnq/view?usp=share_link)
 
 # Diseño arquitectonico
+
+A continuación se presentan los diagramas y diseños arquitectónicos usados para el desarrollo de las historias del Sprint 1. Para estos se tuvieron en cuenta como clase principal "Álbumes" con sus diferentes métodos, atributos y asociaciones con componentes como la API, UI y base de datos.
+
 ## Diagrama de contexto
 ![diagrama de contexto](https://user-images.githubusercontent.com/98671337/198906493-f86e6319-40ef-4c96-be7b-f202f947a3f8.jpg)
 ## Diagrama de arquitectura
