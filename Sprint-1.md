@@ -28,5 +28,12 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 
 [Estrategia de pruebas](https://docs.google.com/document/d/1_RdQH1NyDWeqsQdhJ_UFgyok4tDmkXQh/edit?usp=share_link&ouid=117230139036233446434&rtpof=true&sd=true)
 
+# Resultados estrategia de pruebas iteración 1
+
+Los resultados de la estrategia de pruebas correspondientes a la iteración 1 podrá ser descargada del siguiente link
+
+
+
+
 
 
