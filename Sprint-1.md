@@ -32,8 +32,6 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 
 Los resultados de la estrategia de pruebas correspondientes a la iteración 1 podrá ser descargada del siguiente link
 
-
-
-
+[ResultadoEstrategiaPruebas.pdf](https://github.com/jaalruta/ingenieria-software-app-moviles/files/9947293/ResultadoEstrategiaPruebas.pdf)
 
 
