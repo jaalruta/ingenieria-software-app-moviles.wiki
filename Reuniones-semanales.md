@@ -12,5 +12,9 @@ Registro y soporte de las reuniones grupales que se realizan los lunes después 
 ## Semana 3
 [Grabación reunión](https://user-images.githubusercontent.com/98656539/198919409-3b355dd2-a8e1-457f-90ad-9d944d579120.mp4)
 
+## Semana 4
+[Grabación reunión](https://user-images.githubusercontent.com/98656539/200218067-ffccd683-a8fd-4d42-bcc8-00129f795395.mp4)
+
+
 
 
