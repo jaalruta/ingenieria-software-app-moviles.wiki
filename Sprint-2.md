@@ -25,7 +25,6 @@ A continuación se presentan los diagramas y diseños arquitectónicos usados pa
 
 La estrategia de pruebas podrá ser descargada del siguiente link
 
-[Estrategia de pruebas]()
 
 # Resultados estrategia de pruebas
 
