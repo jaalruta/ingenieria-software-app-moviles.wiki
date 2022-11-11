@@ -37,4 +37,5 @@ Los resultados de la estrategia de pruebas correspondientes a la iteración 1 po
 # Velocidad 
 
 # Retrospectiva
+Retrospectiva(https://miro.com/app/board/uXjVPT6BK_8=/)
 
