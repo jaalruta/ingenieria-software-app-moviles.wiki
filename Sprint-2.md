@@ -2,7 +2,7 @@
 
 El APK generado podrá ser descargado en el siguiente link
 
-[Apk]()
+
 
 # Diseño arquitectónico
 
