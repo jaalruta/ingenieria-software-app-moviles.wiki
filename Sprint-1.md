@@ -35,6 +35,7 @@ Los resultados de la estrategia de pruebas correspondientes a la iteración 1 po
 [ResultadoEstrategiaPruebas.pdf](https://github.com/jaalruta/ingenieria-software-app-moviles/files/9947293/ResultadoEstrategiaPruebas.pdf)
 
 # Velocidad 
+![Velocidad](https://user-images.githubusercontent.com/98656539/201238897-93f8b136-48b1-4c40-947c-3d2f83e8a87e.png)
 
 # Retrospectiva
 [Retrospectiva](https://miro.com/app/board/uXjVPT6BK_8=/)
