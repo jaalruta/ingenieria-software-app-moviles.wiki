@@ -28,6 +28,6 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 
 # Resultados estrategia de pruebas
 
-Los resultados de la estrategia de pruebas correspondientes a la iteración 1 podrá ser descargada del siguiente link
+Los resultados de la estrategia de pruebas correspondientes a la iteración 2 podrá ser descargada del siguiente link
 
 
