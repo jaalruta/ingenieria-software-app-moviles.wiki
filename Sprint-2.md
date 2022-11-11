@@ -39,6 +39,12 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 
 Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de velocidad del sprint 1, con el fin de cumplir los requerimientos y ajustados a la velocidad del equipo, para el sprint 2 se desarrollarán las historias de usuario HU03, HU04 Y HU05
 
+| Identificador          | Nombre       | Descripción     | PHU | 
+|------------------------|--------------|-----------------|-------------|
+| [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesen  | 3 |
+| [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.  | 4 |
+| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | 3 |
+
 
 # Apk Generado para la iteración
 
