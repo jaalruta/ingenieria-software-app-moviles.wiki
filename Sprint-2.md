@@ -57,11 +57,11 @@ El APK generado podrá ser descargado en el siguiente link
 A continuación se presentan los diagramas y diseños arquitectónicos usados para el desarrollo de las historias del Sprint 2. Para estos se tuvieron en cuenta como clase principal "Álbumes" con sus diferentes métodos, atributos y asociaciones con componentes como la API, UI y base de datos.
 
 ## Diagrama de clases
-
+![clases](https://user-images.githubusercontent.com/98656539/201496435-86022a28-b7ad-4a28-9059-022ef7ccd87e.png)
 ## Diagrama de componentes
-
+![componentes](https://user-images.githubusercontent.com/98656539/201496442-fcfbcc5c-769e-4250-81db-128e018b600a.png)
 ## Diagrama de paquetes
-
+![Paquetes](https://user-images.githubusercontent.com/98656539/200142778-7079024a-5424-44fe-b681-c6c201710f57.png)
 ## Diagrama de contexto
 ![diagrama de contexto](https://user-images.githubusercontent.com/98671337/198906493-f86e6319-40ef-4c96-be7b-f202f947a3f8.jpg)
 ## Diagrama de arquitectura
