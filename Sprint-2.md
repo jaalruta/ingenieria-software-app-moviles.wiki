@@ -78,3 +78,6 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 Los resultados de la estrategia de pruebas correspondientes a la iteración 2 podrá ser descargada del siguiente link
 
 
+# Micro Optimizaciones realizadas
+
+
