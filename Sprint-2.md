@@ -80,4 +80,135 @@ Los resultados de la estrategia de pruebas correspondientes a la iteración 2 po
 
 # Micro Optimizaciones realizadas
 
+* Network - NetworkServiceAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201528594-4685f6f3-706a-491c-8504-534469c22669.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201528619-4c05bbed-f947-4e11-a6ee-eb6e4fd7e3be.png)
+
+* Repositories- AlbumDetailRepository
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529333-c77f3bbc-ef8c-4c40-a58c-704047deb48e.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529344-1a7e88d7-9af7-4699-ac1d-39287963bde7.png)
+
+* Repositories- AlbumRepository
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529376-227b5806-771c-472d-9e15-cdbea397c505.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529396-dbbe3a3b-37c0-4d5f-9276-b4e8721a5be4.png)
+
+* Repositories- ArtistaDetailRepository
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529420-5fe6a03a-3653-4bf1-8c84-3960b453a1f0.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529437-65371bb0-0858-4868-9421-8b2deaa566f2.png)
+
+* Repositories- ArtistaRepository
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529460-5444b74e-7af6-4922-9c7a-4ce319d0944b.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529473-44a099f8-df5c-4252-9881-cb82a23cbe88.png)
+
+
+* Repositories- ColeccionistaRepository
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529489-7923ee7c-9854-48e4-939c-30354df6e30e.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529510-fa6e8c4b-bf4d-437e-82e1-5c3f8f08a2cd.png)
+
+* Ui- adapters - AlbumsAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529567-fc0ca3bc-dcac-4881-a109-275f4d6577fc.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529575-e8dfb1af-edd9-486a-9fe3-53b5255c1f7c.png)
+
+* Ui- adapters - ArtistaAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529599-f7963897-45c1-4316-8dd1-6de68fed6fd9.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529610-fd945df2-1f74-46d0-a5ee-a5a5c3d10dce.png)
+
+* Ui- adapters - ArtistaDetailAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529641-3585e462-bd7b-4de9-9035-032472a020d9.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529653-505b783f-831e-44c8-9b8e-d8e35b98993a.png)
+
+
+* Ui- adapters - ColeccionistaAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529679-7af5295b-23cb-44e4-a379-7b295d7e3a70.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529704-a7178af6-fd5d-48e5-ad5d-460b635054fa.png)
+
+* Ui - ArtistaDetailFragment
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529764-5e03e1bd-4bbb-4933-8fde-127a94399b7c.png)
+
+Depues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529778-2fb27679-af55-4840-a224-02a5e5b33995.png)
+
+* Ui - ArtistaFragment
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529808-355a04d0-2d02-464b-93e3-fc938341a046.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529822-7b5e7b6e-d959-41a0-82a1-634178bcbc33.png)
+
+* Viewmodels- ArtistaDetailViewModel
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529894-b9b99c31-5459-4e6e-be61-9583eb1173af.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201529916-7ff34cab-543a-4a0d-a6ce-e28294b02875.png)
 
