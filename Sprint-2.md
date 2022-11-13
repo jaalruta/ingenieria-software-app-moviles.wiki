@@ -80,6 +80,8 @@ Los resultados de la estrategia de pruebas correspondientes a la iteración 2 po
 
 # Micro Optimizaciones realizadas
 
+##  Eliminar los recursos no utilizados
+
 * Network - NetworkServiceAdapter
 
 Antes
@@ -212,3 +214,30 @@ Despues
 
 ![imagen](https://user-images.githubusercontent.com/98671337/201529916-7ff34cab-543a-4a0d-a6ce-e28294b02875.png)
 
+##  Modificación variables en for
+
+* Network - NetworkServiceAdapter
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530120-728a85a8-8cb1-4f25-8410-e572971c3a7e.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530166-d49e3c90-7a7d-439f-8f71-e1b528a5208f.png)
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530266-b09b0714-c9a8-4059-ba82-95cbe559eecd.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530363-aed12578-55f8-4b00-b6dd-d243073e0b7c.png)
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530382-9589cd26-2097-4afc-995d-e075e78e0875.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/201530409-063bf394-ecb0-43cb-a602-c18c6f4aa1bd.png)
