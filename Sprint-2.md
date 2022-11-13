@@ -50,7 +50,7 @@ Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de v
 
 El APK generado podrá ser descargado en el siguiente link
 
-
+[Vinilos](https://drive.google.com/file/d/1gWsh71NCoMWBONG3Nb5uyNh0q5uElGiF/view?usp=share_link)
 
 # Diseño arquitectónico
 
