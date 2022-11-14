@@ -15,6 +15,9 @@ Registro y soporte de las reuniones grupales que se realizan los lunes después 
 ## Semana 4
 [Grabación reunión](https://user-images.githubusercontent.com/98656539/200218067-ffccd683-a8fd-4d42-bcc8-00129f795395.mp4)
 
+## Semana 5
+[Acta Reunión](https://github.com/jaalruta/ingenieria-software-app-moviles/files/9998932/ActaReunionSemana5.pdf)
+
 
 
 
