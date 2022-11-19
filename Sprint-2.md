@@ -77,7 +77,7 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 
 Los resultados de la estrategia de pruebas correspondientes a la iteración 2 podrá ser descargada del siguiente link
 
-[Resulatdo estrategia](https://drive.google.com/file/d/1Ku-X8kmpuwQNyGqFuVdVck8C281RNaCE/view?usp=sharing)
+[Resultado estrategia](https://drive.google.com/file/d/1Ku-X8kmpuwQNyGqFuVdVck8C281RNaCE/view?usp=sharing)
 
 # Micro Optimizaciones realizadas
 
