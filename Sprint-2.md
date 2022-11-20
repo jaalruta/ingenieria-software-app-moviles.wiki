@@ -281,7 +281,7 @@ Maximo consumo de memoria : 109 MB
 
 ![MEMORIA](https://user-images.githubusercontent.com/98680143/202910910-7695a508-a28b-48da-9cbd-543249340d7f.png)
 
-Maximo consumo de cpu : 29%
+Máximo consumo de cpu : 29%
 
 ![CPU](https://user-images.githubusercontent.com/98680143/202910941-113c81c5-04d8-4cee-b4ee-635fe81fcba0.png)
 
@@ -289,3 +289,23 @@ Consumo de red :
 
 ![CONSUMO_RED](https://user-images.githubusercontent.com/98680143/202910958-2c2ad41e-d3f5-47ad-ae55-ec8c5a7bf340.png)
 
+Dispositivo 3 Moto e(6) plus
+
+* Versión Android: 9
+* RAM: 2GB
+* Procesador: Octa-Core Helio P22 
+
+Resultado perfilamiento
+
+![Resultado](https://user-images.githubusercontent.com/98656539/202915476-d0185381-97a8-4cf5-9eb1-9348bea4a3bb.png)
+
+Maximo consumo de memoria : 108 MB
+
+![MEMORIA](https://user-images.githubusercontent.com/98680143/202910910-7695a508-a28b-48da-9cbd-543249340d7f.png)
+
+Maximo consumo de cpu: 24%
+
+![imagen](https://user-images.githubusercontent.com/98671337/201533505-c51bd96c-254e-4308-982e-42616e2ce133.png)
+
+Consumo de red 
+![red](https://user-images.githubusercontent.com/98656539/202915566-cbb7b27b-930f-47eb-a1e7-56e641577c47.png)
