@@ -267,4 +267,25 @@ Consumo de red :
 
 ![imagen](https://user-images.githubusercontent.com/98671337/201533608-54d3b7a0-8e84-44bb-97b9-efc2b9870722.png)
 
+Dispositivo 2 Xiaomi Redmi 9A
+
+* Versión Android: 10
+* RAM: 2GB
+* Procesador: Mediatek Helio G25 Octa Core
+
+Resultado perfilamiento
+
+![perfilamiento](https://user-images.githubusercontent.com/98680143/202910864-d7505afb-82ea-46c3-a128-ec537a8fb0bf.png)
+
+Maximo consumo de memoria : 109 MB
+
+![MEMORIA](https://user-images.githubusercontent.com/98680143/202910910-7695a508-a28b-48da-9cbd-543249340d7f.png)
+
+Maximo consumo de cpu : 29%
+
+![CPU](https://user-images.githubusercontent.com/98680143/202910941-113c81c5-04d8-4cee-b4ee-635fe81fcba0.png)
+
+Consumo de red :
+
+![CONSUMO_RED](https://user-images.githubusercontent.com/98680143/202910958-2c2ad41e-d3f5-47ad-ae55-ec8c5a7bf340.png)
 
