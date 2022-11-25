@@ -311,7 +311,9 @@ Consumo de red
 
 ![red](https://user-images.githubusercontent.com/98656539/202915566-cbb7b27b-930f-47eb-a1e7-56e641577c47.png)
 
-#Velocidad
+# Velocidad
+![Velocidad](https://user-images.githubusercontent.com/98656539/203878440-db1697f1-0dcf-4185-8e8f-93ca3a8cc42f.png)
 
-#Retrospectiva
+# Retrospectiva
+[Retrospectiva](https://miro.com/app/board/uXjVPZOuXIg=/?share_link_id=629788441143)
 
