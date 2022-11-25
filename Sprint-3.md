@@ -37,7 +37,7 @@ DETALLE VELOCIDAD SPRINT DEL EQUIPO
 
 ## Historias de usuario a desarrollar
 
-Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de velocidad del sprint 1 y del sprint 2, con el fin de cumplir los requerimientos y ajustados a la velocidad del equipo, para el sprint 3 se desarrollarán las historias de usuario HU06, HU07 Y HU08
+Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de velocidad del sprint 1 y del sprint 2, con el fin de cumplir los requerimientos y ajustados a la velocidad del equipo, para el sprint 3 se desarrollarán las historias de usuario HU06, HU07 y HU08
 
 | Identificador          | Nombre       | Descripción     | PHU | 
 |------------------------|--------------|-----------------|-------------|
