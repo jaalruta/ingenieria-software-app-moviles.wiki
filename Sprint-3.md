@@ -42,8 +42,8 @@ Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de v
 | Identificador          | Nombre       | Descripción     | PHU | 
 |------------------------|--------------|-----------------|-------------|
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales  | 4 |
-| [HU06](HU06) | Crear Álbum | Como coleccionista quiero agregar un álbum al listado  | 3 |
-| [HU07](HU07) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 3 |
+| [HU07](HU07) | Crear Álbum | Como coleccionista quiero agregar un álbum al listado  | 3 |
+| [HU08](HU08) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 3 |
 
 
 # Apk Generado para la iteración
