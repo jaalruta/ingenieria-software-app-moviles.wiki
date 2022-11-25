@@ -310,3 +310,8 @@ Maximo consumo de cpu: 24%
 Consumo de red 
 
 ![red](https://user-images.githubusercontent.com/98656539/202915566-cbb7b27b-930f-47eb-a1e7-56e641577c47.png)
+
+#Velocidad
+
+#Retrospectiva
+
