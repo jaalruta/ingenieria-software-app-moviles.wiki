@@ -45,7 +45,7 @@ Con base en la experiencia pasada y teniendo en cuenta la buena experiencia de v
 | [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado  | 3 |
 | [HU08](HU08) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 3 |
 
-## Cálculo de velocidad
+## Velocidad
 ![Velocidad](https://user-images.githubusercontent.com/98656539/205462275-32911e49-e324-4e06-8ca6-7aafd0ad9495.png)
 
 # Apk Generado para la iteración
