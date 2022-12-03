@@ -24,3 +24,5 @@ Registro y soporte de las reuniones grupales que se realizan los lunes después 
 ## Semana 7
 [Acta Reunión](https://github.com/jaalruta/ingenieria-software-app-moviles/files/10088009/ActaReunionSemana7.pdf)
 
+## Semana 8
+[Acta Reunión](https://github.com/jaalruta/ingenieria-software-app-moviles/files/10147400/ActaReunionSemana8.pdf)
