@@ -149,3 +149,33 @@ Antes
 Despues
 
 ![imagen](https://user-images.githubusercontent.com/98671337/205510111-8797e2a6-e6c4-4e57-bf26-912f088ddc86.png)
+
+# Perfilamiento
+
+Dispositivo Huawei Y9 prime 2019
+
+* Version android : 12
+* RAM : 4 GB
+* Procesador : Hisilicon Kirin 710F
+
+Resultado perfilamiento
+
+
+Maximo consumo de memoria : 204 MB
+
+![imagen](https://user-images.githubusercontent.com/98671337/205511663-e7ee7393-256a-41d5-b210-479b0b0a9408.png)
+
+
+Maximo consumo de cpu: 15%
+![imagen](https://user-images.githubusercontent.com/98671337/205511636-999487b2-5f26-442c-9602-8202f746fd2b.png)
+
+
+
+Consumo de energia : 
+
+Consumo de energia bajo durante la ejecucion de la app
+
+![imagen](https://user-images.githubusercontent.com/98671337/205511685-23534f5a-2169-412c-9f08-bb371feccc65.png)
+
+
+
