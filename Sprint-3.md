@@ -77,3 +77,5 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 # Resultados estrategia de pruebas
 
 Los resultados de la estrategia de pruebas correspondientes a la iteración 3 podrá ser descargada del siguiente link
+
+[Resultado estrategia](https://drive.google.com/file/d/1bKqqqI5QZ8Euk8uHx4QFxwS-Nc_IaDJq/view?usp=sharing)
