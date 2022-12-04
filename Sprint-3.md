@@ -114,3 +114,7 @@ Descripciones de elementos
 com.miso.vinilos:id/empresaAlbum
 El texto hablado de este elemento en el que se puede hacer clic: "Ingrese Empresa Discografica" es idéntico al de otros 1 elementos.
 
+Se ajusta lo reportado como error de accesibilidad
+
+![Screenshot_20221204_135307_com miso vinilos](https://user-images.githubusercontent.com/98671337/205509776-bc5d6c24-0a47-4dc6-8db0-960e009b1e33.jpg)
+
