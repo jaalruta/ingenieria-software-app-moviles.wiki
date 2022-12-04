@@ -118,3 +118,34 @@ Se ajusta lo reportado como error de accesibilidad
 
 ![Screenshot_20221204_135307_com miso vinilos](https://user-images.githubusercontent.com/98671337/205509776-bc5d6c24-0a47-4dc6-8db0-960e009b1e33.jpg)
 
+
+# Micro Optimizaciones Realizadas
+
+AlbumCreateFragment (Se eliminan imports no usados)
+
+Antes
+![imagen](https://user-images.githubusercontent.com/98671337/205510012-db51d536-661a-4855-97a9-052428f94708.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/205510023-83d05f41-2d02-41e4-a765-460744bfeba4.png)
+
+ColeccionistaDetailFragment (Se eliminan imports no usados)
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/205510047-b0a83432-e5fd-4ad2-b71c-eaac73dd0a11.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/205510066-a4b11fba-5c44-4b95-b259-b789d9b65903.png)
+
+AlbumDetailFragment (Se eliminan imports no usados)
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/205510097-4bf92149-af8e-43c1-b7b9-1ae54d07ecd6.png)
+
+Despues
+
+![imagen](https://user-images.githubusercontent.com/98671337/205510111-8797e2a6-e6c4-4e57-bf26-912f088ddc86.png)
