@@ -178,4 +178,30 @@ Consumo de energia bajo durante la ejecucion de la app
 ![imagen](https://user-images.githubusercontent.com/98671337/205511685-23534f5a-2169-412c-9f08-bb371feccc65.png)
 
 
+Dispositivo 2 Xiaomi Redmi 9A
+
+* Versión Android: 10
+* RAM: 2GB
+* Procesador: Mediatek Helio G25 Octa Core
+
+Resultado perfilamiento
+
+![RESULTADO_PERFILAMIENTO](https://user-images.githubusercontent.com/98680143/205522010-d47a11c9-49ed-420e-855b-2fa600dde147.png)
+
+Maximo consumo de memoria : 109.7 MB
+
+![MEMORIA](https://user-images.githubusercontent.com/98680143/205522050-2d31c72d-78e5-463a-8c00-c258bfaab70c.png)
+
+Máximo consumo de cpu : 20%
+
+![CPU](https://user-images.githubusercontent.com/98680143/205522080-1efc1afe-c1ec-4bad-b99f-126362c4d322.png)
+
+Consumo de energia medio durante la ejecucion de la app:
+
+![ENERGIA](https://user-images.githubusercontent.com/98680143/205522105-c5ecc91f-09aa-4747-bf97-07c351343868.png)
+
+
+
+
+
 
