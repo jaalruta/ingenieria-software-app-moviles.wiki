@@ -79,3 +79,38 @@ La estrategia de pruebas podrá ser descargada del siguiente link
 Los resultados de la estrategia de pruebas correspondientes a la iteración 3 podrá ser descargada del siguiente link
 
 [Resultado estrategia](https://drive.google.com/file/d/1bKqqqI5QZ8Euk8uHx4QFxwS-Nc_IaDJq/view?usp=sharing)
+
+# Reporte Accesibilidad
+
+## Reporte Lint
+
+Antes
+
+![imagen](https://user-images.githubusercontent.com/98671337/205507169-4fed7f9d-20cc-40ac-868d-4eaa8c2aadba.png)
+
+Despues
+Se realizan las correcciones indicadas de accesibilidad de lint
+![imagen](https://user-images.githubusercontent.com/98671337/205507396-85b09b65-d92b-45f1-9813-eaa89ce83c53.png)
+
+## Reporte de aplicacion de prueba de accesibilidad
+
+![screen1](https://user-images.githubusercontent.com/98671337/205508846-b9d28e48-cbf4-494b-ac36-463ba4893f3c.png)
+
+Descripciones de elementos
+com.miso.vinilos:id/albumMenu
+El texto hablado de este elemento en el que se puede hacer clic: "Albumes" es idéntico al de otros 2 elementos.
+
+![screen11](https://user-images.githubusercontent.com/98671337/205508862-6efee702-64f6-478c-93b4-684f5ff43cba.png)
+Contraste del texto
+
+android:id/text1
+La relación de contraste del texto del elemento es 1,24. Esta cifra se basa en una estimación del color #040404 del primer plano y del color #1F1F1F del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
+
+Contraste del texto
+android:id/text1
+La relación de contraste del texto del elemento es 1,24. Esta cifra se basa en una estimación del color #040404 del primer plano y del color #1F1F1F del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
+
+Descripciones de elementos
+com.miso.vinilos:id/empresaAlbum
+El texto hablado de este elemento en el que se puede hacer clic: "Ingrese Empresa Discografica" es idéntico al de otros 1 elementos.
+
